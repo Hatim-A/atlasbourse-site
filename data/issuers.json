@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "note": "Each ticker was confirmed on the issuer's own website or in its own financial publication, at the evidence link. Names, tickers and sectors are factual identifiers written by the AtlasBourse authors; nothing is copied from exchange or regulator databases.",
+  "issuers": [
+    {
+      "symbol": "AFM",
+      "name": "AFMA",
+      "sector": "Insurance brokerage",
+      "website": "https://afma.ma/",
+      "evidence": "https://afma.ma/communication-financiere"
+    },
+    {
+      "symbol": "CMG",
+      "name": "CMGP Group",
+      "aliases": ["CMGP"],
+      "sector": "Agriculture",
+      "website": "https://cmgp-group.com/",
+      "evidence": "https://cmgp-group.com/wp-content/uploads/2024/11/Resume-du-prospectus_VUK.pdf"
+    },
+    {
+      "symbol": "CMT",
+      "name": "Compagnie Minière de Touissit",
+      "aliases": ["Minière Touissit"],
+      "sector": "Mining",
+      "website": "https://www.cmt.ma/",
+      "evidence": "https://www.cmt.ma/investisseurs/"
+    },
+    {
+      "symbol": "CDM",
+      "name": "Crédit du Maroc",
+      "aliases": ["Credit du Maroc"],
+      "sector": "Banking",
+      "website": "https://www.creditdumaroc.ma/",
+      "evidence": "https://www.creditdumaroc.ma/sites/default/files/resume_du_prospectus_emission_dactions_ordinaires_a_travers_une_augmentation_de_capital_version_anglaise.pdf"
+    },
+    {
+      "symbol": "IMO",
+      "name": "Immorente Invest",
+      "aliases": ["Immorente"],
+      "sector": "Real estate investment",
+      "website": "https://immorente.ma/",
+      "evidence": "https://immorente.ma/wp-content/uploads/2018/04/Note_dinformation_IPO_IMMORENTE.pdf"
+    },
+    {
+      "symbol": "SNA",
+      "name": "Stokvis Nord Afrique",
+      "aliases": ["Stokvis"],
+      "sector": "Equipment distribution",
+      "website": "https://stokvis.ma/",
+      "evidence": "https://stokvis.ma/wp-content/uploads/2025/02/Resume-du-prospectus-version-anglaise.pdf"
+    },
+    {
+      "symbol": "T2S",
+      "name": "T2S Group",
+      "aliases": ["T2S Group Holding"],
+      "sector": "Healthcare",
+      "website": "https://t2s.group/",
+      "evidence": "https://t2s.group/wp-content/uploads/2026/07/T2SGroup_NotedOperationvDEF.pdf"
+    },
+    {
+      "symbol": "TMA",
+      "name": "TotalEnergies Marketing Maroc",
+      "sector": "Fuel distribution",
+      "website": "https://totalenergies.ma/",
+      "evidence": "https://totalenergies.ma/propos/compagnie-totalenergies/espace-actionnaires"
+    }
+  ]
+}

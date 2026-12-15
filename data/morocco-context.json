@@ -1,0 +1,71 @@
+{
+  "retrieved": "2026-12-10",
+  "attribution": "World Bank, World Development Indicators. Morocco GDP growth draws on national statistical offices and central banks, OECD national accounts, and World Bank staff estimates. Listed domestic market capitalization draws on the World Federation of Exchanges database. Annual observations were selected and reordered by year. Values retain source precision.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "indicators": [
+    {
+      "id": "NY.GDP.MKTP.KD.ZG",
+      "title": "GDP growth (annual %)",
+      "unit": "%",
+      "source": "https://api.worldbank.org/v2/country/MAR/indicator/NY.GDP.MKTP.KD.ZG?date=2019:2024&format=json",
+      "observations": [
+        {
+          "year": 2019,
+          "value": "2.89097476137077"
+        },
+        {
+          "year": 2020,
+          "value": "-7.17820744246774"
+        },
+        {
+          "year": 2021,
+          "value": "8.15473889823681"
+        },
+        {
+          "year": 2022,
+          "value": "1.81269242194809"
+        },
+        {
+          "year": 2023,
+          "value": "3.65564411017931"
+        },
+        {
+          "year": 2024,
+          "value": "3.79336515978963"
+        }
+      ]
+    },
+    {
+      "id": "CM.MKT.LCAP.GD.ZS",
+      "title": "Market capitalization of listed domestic companies (% of GDP)",
+      "unit": "%",
+      "source": "https://api.worldbank.org/v2/country/MAR/indicator/CM.MKT.LCAP.GD.ZS?date=2019:2024&format=json",
+      "observations": [
+        {
+          "year": 2019,
+          "value": "50.740866290361"
+        },
+        {
+          "year": 2020,
+          "value": "54.0361271959501"
+        },
+        {
+          "year": 2021,
+          "value": "52.5035553034923"
+        },
+        {
+          "year": 2022,
+          "value": "40.9209432720903"
+        },
+        {
+          "year": 2023,
+          "value": "43.462570386766"
+        },
+        {
+          "year": 2024,
+          "value": "46.3602385616424"
+        }
+      ]
+    }
+  ]
+}

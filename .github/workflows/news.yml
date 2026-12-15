@@ -1,0 +1,39 @@
+# Installed into the published site repository as .github/workflows/news.yml
+# by scripts/publish-site.sh. Refreshes news.json from the GDELT Project's open
+# DOC 2.0 API and commits only when the headlines change.
+name: Refresh news snapshot
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+      - name: Fetch headlines
+        run: node tools/fetch-news.ts --out news.json --issuers data/issuers.json
+      - name: Commit when headlines changed
+        run: |
+          git add news.json
+          if git diff --cached --quiet; then
+            echo "No change to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh news snapshot"
+          git push
