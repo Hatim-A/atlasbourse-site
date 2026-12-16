@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-16T02:27:59.805Z",
+ "generated": "2026-12-16T17:23:26.327Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -19,6 +19,58 @@
  },
  "articles": [
   {
+   "title": "Fiscalité",
+   "url": "https://ecoactu.ma/cimentiers-lapc-alerte-sur-la-pression-fiscale-is-a-40/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-16T17:00:02Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "BKGR · Actualité financière",
+   "url": "https://ecoactu.ma/cosumar-bkgr-recommandation-a-lachat-hausse-de-26/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-16T14:00:32Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "OPCVM · Actualité financière",
+   "url": "https://ecoactu.ma/opcvm-plus-de-50-mds-de-dh-de-souscriptions-nettes/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-16T12:00:11Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Banques et crédit",
+   "url": "https://ecoactu.ma/pas-de-revolut-au-maroc-pour-linstant-les-trois-verrous-dabdellatif-jouahri/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-16T08:30:40Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
    "title": "Développement territorial",
    "url": "https://www.hcp.ma/Premier-Forum-national-Data-Territoires-la-donnee-au-service-du-pilotage-strategique-du-developpement-territorial_a4385.html",
    "domain": "hcp.ma",
@@ -27,6 +79,32 @@
    "published": "2026-12-15T18:07:00Z",
    "topics": [
     "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Séance à Casablanca",
+   "url": "https://www.challenge.ma/bourse-de-casablanca-labelvie-groupe-sonne-la-cloche-video-328125/",
+   "domain": "challenge.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T15:39:22Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Bank Al-Maghrib · Politique monétaire",
+   "url": "https://www.challenge.ma/taux-directeur-bank-al-maghrib-opte-pour-la-statu-quo-328123/",
+   "domain": "challenge.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T15:09:38Z",
+   "topics": [
+    "market"
    ],
    "symbols": [],
    "kind": "topic"
@@ -71,12 +149,38 @@
    "kind": "topic"
   },
   {
+   "title": "Banques et crédit",
+   "url": "https://www.challenge.ma/secteur-financier-du-changement-a-la-cfc-et-au-credit-agricole-328091/",
+   "domain": "challenge.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T12:06:14Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
    "title": "Développement territorial",
    "url": "https://www.hcp.ma/Allocution-d-ouverture-de-Monsieur-le-Haut-Commissaire-au-Plan-a-l-occasion-du-Forum-Data-Territoires-La-donnee-au-coeur_a4383.html",
    "domain": "hcp.ma",
    "language": "French",
    "country": "Morocco",
    "published": "2026-12-15T11:52:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Watec · Actualité financière",
+   "url": "https://www.challenge.ma/bourse-watec-ouvre-son-capital-pour-financer-son-virage-industriel-328088/",
+   "domain": "challenge.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T10:38:18Z",
    "topics": [
     "economy"
    ],
@@ -533,45 +637,6 @@
    "symbols": [
     "CSR"
    ],
-   "kind": "topic"
-  },
-  {
-   "title": "CDG Capital · Indicateurs à septembre",
-   "url": "https://ecoactu.ma/cdg-capital-ameliore-son-pnb-consolide/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-02T16:30:03Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "CDG Capital · Indicateurs à septembre",
-   "url": "https://www.challenge.ma/cdg-capital-le-pnb-consolide-en-hausse-de-94-a-fin-septembre-327493/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-02T14:52:23Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "BKGR · Indicateurs à septembre",
-   "url": "https://www.challenge.ma/bkgr-les-societes-cotees-progressent-de-108-a-fin-septembre-327486/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-02T12:15:00Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
    "kind": "topic"
   }
  ]
