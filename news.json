@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-15T02:04:07.375Z",
+ "generated": "2026-12-16T02:27:59.805Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,149 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Développement territorial",
+   "url": "https://www.hcp.ma/Premier-Forum-national-Data-Territoires-la-donnee-au-service-du-pilotage-strategique-du-developpement-territorial_a4385.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T18:07:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Bank Al-Maghrib · Croissance économique",
+   "url": "https://ecoactu.ma/croissance-43-en-2026-selon-bank-al-maghrib/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T13:44:37Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "BAM · Politique monétaire",
+   "url": "https://ecoactu.ma/bam-le-conseil-maintient-le-taux-directeur-inchange/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T13:29:20Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Financement",
+   "url": "https://ecoactu.ma/maroc-kfw-signature-accords-de-financement-501millions/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T13:20:57Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Développement territorial",
+   "url": "https://www.hcp.ma/Allocution-d-ouverture-de-Monsieur-le-Haut-Commissaire-au-Plan-a-l-occasion-du-Forum-Data-Territoires-La-donnee-au-coeur_a4383.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T11:52:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Banques et crédit",
+   "url": "https://ecoactu.ma/bank-of-africaa-elue-banque-marocaine-de-lannee-2026-par-the-banker-pour-la-troisieme-annee-consecutive/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T09:30:50Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Saham Bank · Actualité financière",
+   "url": "https://ecoactu.ma/saham-bank-et-mastercard-scellent-un-partenariat-strategique-pour-accelerer-linnovation-dans-les-paiements-au-maroc/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-15T08:30:45Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Banques et crédit",
+   "url": "https://ecoactu.ma/supervision-bancaire-regulateurs-arabes-conclave-rabat/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-14T16:30:00Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Bourse de Casablanca · ouverture de séance",
+   "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-hausse-8/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-14T10:30:41Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Enquête sur la conjoncture des entreprises",
+   "url": "https://ecoactu.ma/conjoncture-signaux-contrastes-de-leconomie-marocaine/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-14T09:30:13Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Bank Al-Maghrib · Politique monétaire",
+   "url": "https://ecoactu.ma/taux-directeur-marche-statu-quo-bank-al-maghrib/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-14T09:00:34Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "OCP · Actualité financière",
    "url": "https://www.challenge.ma/groupe-ocp-transformer-les-difficultes-en-opportunites-327832/",
@@ -430,18 +573,6 @@
    ],
    "symbols": [],
    "kind": "topic"
-  },
-  {
-   "title": "دراسة مغربية تقترح تقاسم مخاطر القروض البنكية لإنقاذ المقاولات المتعثرة",
-   "url": "https://www.hespress.com/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%AA%D9%82%D8%A7%D8%B3%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D9%88%D8%B6-1846909.html",
-   "domain": "hespress.com",
-   "language": "Arabic",
-   "country": "Morocco",
-   "published": "2026-12-01T02:30:00Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": []
   }
  ]
 }
