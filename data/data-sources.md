@@ -1,6 +1,6 @@
 # Data sources and terms
 
-AtlasBourse uses only open data and the issuers' own public documents. This page lists every source, the terms it is used under, and what the project deliberately does not use.
+AtlasBourse uses open data, facts the companies publish about themselves, and invented demo figures. This page lists every source, the terms it is used under, and what the project deliberately does not use.
 
 This is a description of the project's practice, not legal advice.
 
@@ -8,7 +8,7 @@ This is a description of the project's practice, not legal advice.
 
 | Data | Source | Terms | What is kept |
 | --- | --- | --- | --- |
-| Annual financial statements | Each issuer's published annual reports and financial communications | Mandatory public disclosures, cited figure by figure | Selected line items, each with a link to the original document ([data contract](data-contract.md)) |
+| Demo financial statements | Invented by `make-demo.ts` | Not real data; see [demo data](demo-data.md) | Synthetic annual figures under the directory's company names, labelled as demo everywhere they appear |
 | Macro indicators | [World Bank World Development Indicators](https://data.worldbank.org/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution | Two annual series for Morocco ([morocco-context.json](morocco-context.json)) |
 | Company directory | Each company's own website or its own financial publications | Factual identifiers (name, ticker, sector) | Name, ticker, a sector label written by the AtlasBourse authors, and the link where the ticker was confirmed ([issuers.json](issuers.json)) |
 | News headlines | [The GDELT Project](https://www.gdeltproject.org/) DOC 2.0 API | Open for unlimited and unrestricted use, with attribution to GDELT and a link to its site | Headline, link, outlet domain, language and time. No article text, summaries or images |
@@ -25,6 +25,8 @@ Visitors' browsers therefore never contact GDELT or any other third party. The s
 Publishers who want their headlines removed can open an issue on the [site repository](https://github.com/Hatim-A/atlasbourse-site/issues). Add the domain to `EXCLUDED_DOMAINS` in `fetch-news.ts`, and the next run drops it.
 
 ## Sources deliberately not used
+
+- **Issuers' annual reports on the public site.** The legal notices of the issuers we checked (including Cosumar, Ciments du Maroc, Marsa Maroc, Sonasid and Managem) forbid reproducing or extracting their content without written consent. The public site therefore shows [invented demo figures](demo-data.md). Maroc Telecom's and Akdital's robots.txt files also turn away Anthropic's crawler by name. Figures transcribed from filings stay in the private build until an issuer grants permission.
 
 - **Bourse de Casablanca website and data.** Its legal notice forbids reproducing its content without prior written agreement, and it sells market data under licence. AtlasBourse does not copy its prices, indices, issuer lists, logos or pages, and does not call its internal APIs.
 - **AMMC website.** Its legal notice limits use to personal, non-commercial purposes and forbids transferring its content to another site. AtlasBourse does not copy its issuer lists or documents.

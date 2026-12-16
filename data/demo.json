@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "title": "Demo dataset · invented figures, not real company results",
+  "currency": "MAD",
+  "companies": [
+    {
+      "symbol": "AFM",
+      "name": "AFMA",
+      "sector": "Insurance brokerage",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-16",
+          "revenue": "268164000",
+          "netIncome": "69527000",
+          "operatingCashFlow": "99521000",
+          "capitalExpenditure": "5788000",
+          "totalEquity": "380235000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-18",
+          "revenue": "276861000",
+          "netIncome": "84834000",
+          "operatingCashFlow": "76513000",
+          "capitalExpenditure": "13332000",
+          "totalEquity": "418410000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-19",
+          "revenue": "242105000",
+          "netIncome": "67710000",
+          "operatingCashFlow": "107494000",
+          "capitalExpenditure": "10095000",
+          "totalEquity": "448880000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-22",
+          "revenue": "246630000",
+          "netIncome": "33565000",
+          "operatingCashFlow": "56014000",
+          "capitalExpenditure": "16136000",
+          "totalEquity": "463984000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-28",
+          "revenue": "251658000",
+          "netIncome": "51680000",
+          "operatingCashFlow": "70370000",
+          "capitalExpenditure": "17416000",
+          "totalEquity": "487240000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-26",
+          "revenue": "253369000",
+          "netIncome": "52335000",
+          "operatingCashFlow": "52918000",
+          "capitalExpenditure": "11852000",
+          "totalEquity": "510791000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-27",
+          "revenue": "264011000",
+          "netIncome": "76511000",
+          "operatingCashFlow": "93404000",
+          "capitalExpenditure": "14407000",
+          "totalEquity": "545221000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-29",
+          "revenue": "258206000",
+          "netIncome": "75520000",
+          "operatingCashFlow": "109931000",
+          "capitalExpenditure": "15163000",
+          "totalEquity": "579205000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for AFMA, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "CMG",
+      "name": "CMGP Group",
+      "sector": "Agriculture",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-19",
+          "revenue": "1482727000",
+          "netIncome": "98252000",
+          "operatingCashFlow": "171839000",
+          "capitalExpenditure": "77536000",
+          "totalEquity": "1579315000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-20",
+          "revenue": "1516438000",
+          "netIncome": "88400000",
+          "operatingCashFlow": "107949000",
+          "capitalExpenditure": "46816000",
+          "totalEquity": "1619095000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-22",
+          "revenue": "1311791000",
+          "netIncome": "77230000",
+          "operatingCashFlow": "111967000",
+          "capitalExpenditure": "34330000",
+          "totalEquity": "1653849000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-19",
+          "revenue": "1448151000",
+          "netIncome": "61352000",
+          "operatingCashFlow": "73625000",
+          "capitalExpenditure": "90575000",
+          "totalEquity": "1681457000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-17",
+          "revenue": "1413909000",
+          "netIncome": "59363000",
+          "operatingCashFlow": "79621000",
+          "capitalExpenditure": "44141000",
+          "totalEquity": "1708170000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-17",
+          "revenue": "1491601000",
+          "netIncome": "82634000",
+          "operatingCashFlow": "88066000",
+          "capitalExpenditure": "79858000",
+          "totalEquity": "1745355000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-20",
+          "revenue": "1513241000",
+          "netIncome": "58710000",
+          "operatingCashFlow": "76004000",
+          "capitalExpenditure": "57935000",
+          "totalEquity": "1771775000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-26",
+          "revenue": "1578999000",
+          "netIncome": "96342000",
+          "operatingCashFlow": "128382000",
+          "capitalExpenditure": "82291000",
+          "totalEquity": "1815129000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for CMGP Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "CMT",
+      "name": "Compagnie Minière de Touissit",
+      "sector": "Mining",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-17",
+          "revenue": "833114000",
+          "netIncome": "129573000",
+          "operatingCashFlow": "207218000",
+          "capitalExpenditure": "53864000",
+          "totalEquity": "918929000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-22",
+          "revenue": "889458000",
+          "netIncome": "123454000",
+          "operatingCashFlow": "212739000",
+          "capitalExpenditure": "37402000",
+          "totalEquity": "974483000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-16",
+          "revenue": "848108000",
+          "netIncome": "125883000",
+          "operatingCashFlow": "141023000",
+          "capitalExpenditure": "67428000",
+          "totalEquity": "1031131000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-28",
+          "revenue": "825278000",
+          "netIncome": "105621000",
+          "operatingCashFlow": "181633000",
+          "capitalExpenditure": "30057000",
+          "totalEquity": "1078661000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-23",
+          "revenue": "836379000",
+          "netIncome": "120843000",
+          "operatingCashFlow": "125303000",
+          "capitalExpenditure": "26833000",
+          "totalEquity": "1133040000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-23",
+          "revenue": "812561000",
+          "netIncome": "84861000",
+          "operatingCashFlow": "134489000",
+          "capitalExpenditure": "29711000",
+          "totalEquity": "1171227000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-15",
+          "revenue": "862614000",
+          "netIncome": "144712000",
+          "operatingCashFlow": "139505000",
+          "capitalExpenditure": "52788000",
+          "totalEquity": "1236348000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-15",
+          "revenue": "931325000",
+          "netIncome": "116292000",
+          "operatingCashFlow": "124970000",
+          "capitalExpenditure": "26993000",
+          "totalEquity": "1288679000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Compagnie Minière de Touissit, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "CDM",
+      "name": "Crédit du Maroc",
+      "sector": "Banking",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-23",
+          "revenue": "3079403000",
+          "netIncome": "665707000",
+          "operatingCashFlow": "758540000",
+          "capitalExpenditure": "162932000",
+          "totalEquity": "4679016000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-21",
+          "revenue": "3316662000",
+          "netIncome": "603330000",
+          "operatingCashFlow": "586698000",
+          "capitalExpenditure": "210297000",
+          "totalEquity": "4950515000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-20",
+          "revenue": "2856814000",
+          "netIncome": "430319000",
+          "operatingCashFlow": "623978000",
+          "capitalExpenditure": "141127000",
+          "totalEquity": "5144158000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-25",
+          "revenue": "3027376000",
+          "netIncome": "526329000",
+          "operatingCashFlow": "825976000",
+          "capitalExpenditure": "231175000",
+          "totalEquity": "5381006000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-25",
+          "revenue": "3220413000",
+          "netIncome": "811420000",
+          "operatingCashFlow": "784870000",
+          "capitalExpenditure": "216051000",
+          "totalEquity": "5746145000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-29",
+          "revenue": "3337512000",
+          "netIncome": "777842000",
+          "operatingCashFlow": "1321672000",
+          "capitalExpenditure": "219393000",
+          "totalEquity": "6096174000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-21",
+          "revenue": "3418349000",
+          "netIncome": "823585000",
+          "operatingCashFlow": "950226000",
+          "capitalExpenditure": "260601000",
+          "totalEquity": "6466787000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-19",
+          "revenue": "3486982000",
+          "netIncome": "737352000",
+          "operatingCashFlow": "1073661000",
+          "capitalExpenditure": "177038000",
+          "totalEquity": "6798596000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Crédit du Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "IMO",
+      "name": "Immorente Invest",
+      "sector": "Real estate investment",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-18",
+          "revenue": "109408000",
+          "netIncome": "41184000",
+          "operatingCashFlow": "54008000",
+          "capitalExpenditure": "6753000",
+          "totalEquity": "132154000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-25",
+          "revenue": "115000000",
+          "netIncome": "24651000",
+          "operatingCashFlow": "23695000",
+          "capitalExpenditure": "9071000",
+          "totalEquity": "143247000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-21",
+          "revenue": "109821000",
+          "netIncome": "48248000",
+          "operatingCashFlow": "73064000",
+          "capitalExpenditure": "7561000",
+          "totalEquity": "164958000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-29",
+          "revenue": "108594000",
+          "netIncome": "30337000",
+          "operatingCashFlow": "42201000",
+          "capitalExpenditure": "3071000",
+          "totalEquity": "178609000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-21",
+          "revenue": "118953000",
+          "netIncome": "53657000",
+          "operatingCashFlow": "82598000",
+          "capitalExpenditure": "4712000",
+          "totalEquity": "202755000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-28",
+          "revenue": "117938000",
+          "netIncome": "56346000",
+          "operatingCashFlow": "60397000",
+          "capitalExpenditure": "4248000",
+          "totalEquity": "228111000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-26",
+          "revenue": "120620000",
+          "netIncome": "33340000",
+          "operatingCashFlow": "57434000",
+          "capitalExpenditure": "5397000",
+          "totalEquity": "243114000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-16",
+          "revenue": "125602000",
+          "netIncome": "39415000",
+          "operatingCashFlow": "50954000",
+          "capitalExpenditure": "5116000",
+          "totalEquity": "260851000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Immorente Invest, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "SNA",
+      "name": "Stokvis Nord Afrique",
+      "sector": "Equipment distribution",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-23",
+          "revenue": "469494000",
+          "netIncome": "15893000",
+          "operatingCashFlow": "27041000",
+          "capitalExpenditure": "26686000",
+          "totalEquity": "606017000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-28",
+          "revenue": "467067000",
+          "netIncome": "18418000",
+          "operatingCashFlow": "17024000",
+          "capitalExpenditure": "12485000",
+          "totalEquity": "614305000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-25",
+          "revenue": "432874000",
+          "netIncome": "22972000",
+          "operatingCashFlow": "27560000",
+          "capitalExpenditure": "22349000",
+          "totalEquity": "624643000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-19",
+          "revenue": "441429000",
+          "netIncome": "23307000",
+          "operatingCashFlow": "21711000",
+          "capitalExpenditure": "28776000",
+          "totalEquity": "635131000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-16",
+          "revenue": "477524000",
+          "netIncome": "19631000",
+          "operatingCashFlow": "18951000",
+          "capitalExpenditure": "27537000",
+          "totalEquity": "643965000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-25",
+          "revenue": "475858000",
+          "netIncome": "22320000",
+          "operatingCashFlow": "34047000",
+          "capitalExpenditure": "31238000",
+          "totalEquity": "654009000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-24",
+          "revenue": "509147000",
+          "netIncome": "12789000",
+          "operatingCashFlow": "20904000",
+          "capitalExpenditure": "35580000",
+          "totalEquity": "659764000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-29",
+          "revenue": "541052000",
+          "netIncome": "20430000",
+          "operatingCashFlow": "34568000",
+          "capitalExpenditure": "11854000",
+          "totalEquity": "668958000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for Stokvis Nord Afrique, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "T2S",
+      "name": "T2S Group",
+      "sector": "Healthcare",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-27",
+          "revenue": "644501000",
+          "netIncome": "65341000",
+          "operatingCashFlow": "68044000",
+          "capitalExpenditure": "40201000",
+          "totalEquity": "955896000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-15",
+          "revenue": "609699000",
+          "netIncome": "58703000",
+          "operatingCashFlow": "78207000",
+          "capitalExpenditure": "12916000",
+          "totalEquity": "982313000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-18",
+          "revenue": "580364000",
+          "netIncome": "67397000",
+          "operatingCashFlow": "93394000",
+          "capitalExpenditure": "26279000",
+          "totalEquity": "1012641000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-24",
+          "revenue": "598479000",
+          "netIncome": "72547000",
+          "operatingCashFlow": "70743000",
+          "capitalExpenditure": "31672000",
+          "totalEquity": "1045288000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-21",
+          "revenue": "656877000",
+          "netIncome": "51401000",
+          "operatingCashFlow": "46999000",
+          "capitalExpenditure": "13194000",
+          "totalEquity": "1068418000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-20",
+          "revenue": "721638000",
+          "netIncome": "76691000",
+          "operatingCashFlow": "94596000",
+          "capitalExpenditure": "44841000",
+          "totalEquity": "1102929000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-19",
+          "revenue": "693296000",
+          "netIncome": "69411000",
+          "operatingCashFlow": "113672000",
+          "capitalExpenditure": "15381000",
+          "totalEquity": "1134164000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-15",
+          "revenue": "709357000",
+          "netIncome": "56459000",
+          "operatingCashFlow": "60678000",
+          "capitalExpenditure": "20291000",
+          "totalEquity": "1159570000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for T2S Group, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "TMA",
+      "name": "TotalEnergies Marketing Maroc",
+      "sector": "Fuel distribution",
+      "periods": [
+        {
+          "year": 2018,
+          "published": "2019-04-15",
+          "revenue": "8306175000",
+          "netIncome": "368431000",
+          "operatingCashFlow": "378984000",
+          "capitalExpenditure": "205560000",
+          "totalEquity": "11688762000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2019,
+          "published": "2020-04-24",
+          "revenue": "7998068000",
+          "netIncome": "246801000",
+          "operatingCashFlow": "226527000",
+          "capitalExpenditure": "230291000",
+          "totalEquity": "11799822000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2020,
+          "published": "2021-04-21",
+          "revenue": "7318331000",
+          "netIncome": "418023000",
+          "operatingCashFlow": "505198000",
+          "capitalExpenditure": "428737000",
+          "totalEquity": "11987933000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2021,
+          "published": "2022-04-17",
+          "revenue": "7993256000",
+          "netIncome": "490476000",
+          "operatingCashFlow": "570814000",
+          "capitalExpenditure": "487520000",
+          "totalEquity": "12208647000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2022,
+          "published": "2023-04-28",
+          "revenue": "8736757000",
+          "netIncome": "465300000",
+          "operatingCashFlow": "585792000",
+          "capitalExpenditure": "366279000",
+          "totalEquity": "12418032000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2023,
+          "published": "2024-04-25",
+          "revenue": "9610153000",
+          "netIncome": "334174000",
+          "operatingCashFlow": "313587000",
+          "capitalExpenditure": "307650000",
+          "totalEquity": "12568410000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2024,
+          "published": "2025-04-18",
+          "revenue": "9362155000",
+          "netIncome": "577103000",
+          "operatingCashFlow": "726149000",
+          "capitalExpenditure": "581107000",
+          "totalEquity": "12828107000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        },
+        {
+          "year": 2025,
+          "published": "2026-04-28",
+          "revenue": "9080471000",
+          "netIncome": "365733000",
+          "operatingCashFlow": "575605000",
+          "capitalExpenditure": "525913000",
+          "totalEquity": "12992687000",
+          "netDebt": null,
+          "basis": "consolidated",
+          "source": {
+            "title": "Demo figures for TotalEnergies Marketing Maroc, invented for illustration, not from any filing",
+            "url": "https://github.com/Hatim-A/atlasbourse-site/blob/main/data/demo-data.md",
+            "page": null
+          }
+        }
+      ]
+    }
+  ]
+}
