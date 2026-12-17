@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-17T13:24:04.037Z",
+ "generated": "2026-12-17T22:14:26.313Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,19 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Projets d’investissement",
+   "url": "https://ecoactu.ma/khouribga-une-nouvelle-etape-attraction-investissements/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-17T16:00:39Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Bank Al-Maghrib · Banques et crédit",
    "url": "https://ecoactu.ma/bank-al-maghrib-banque-centrale-soudan/",
