@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-16T17:23:26.327Z",
+ "generated": "2026-12-17T00:17:42.308Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,19 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "CDG Capital · Actualité financière",
+   "url": "https://ecoactu.ma/cdg-cdg-capital-gestion-cdg-capital-bourse-cih-bank/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-16T22:12:36Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Fiscalité",
    "url": "https://ecoactu.ma/cimentiers-lapc-alerte-sur-la-pression-fiscale-is-a-40/",
@@ -604,38 +617,6 @@
    "symbols": [
     "ATL",
     "BCI"
-   ],
-   "kind": "topic"
-  },
-  {
-   "title": "Indicateurs à septembre",
-   "url": "https://ecoactu.ma/snep-hausse-du-chiffre-daffaires/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-02T18:00:38Z",
-   "topics": [
-    "market",
-    "issuers"
-   ],
-   "symbols": [
-    "SNP"
-   ],
-   "kind": "topic"
-  },
-  {
-   "title": "Indicateurs à septembre",
-   "url": "https://ecoactu.ma/cosumar-un-ca-consolide-de-717-mds/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-02T17:30:26Z",
-   "topics": [
-    "market",
-    "issuers"
-   ],
-   "symbols": [
-    "CSR"
    ],
    "kind": "topic"
   }
