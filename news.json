@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-18T12:58:21.496Z",
+ "generated": "2026-12-18T22:09:16.620Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,19 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Saham Bank · Actualité financière",
+   "url": "https://ecoactu.ma/saham-bank-elue-service-client-de-lannee-2027/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-18T13:00:09Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Banques et crédit",
    "url": "https://ecoactu.ma/liquidite-bancaire-le-deficit-se-creuse-a-1434-milliards/",
