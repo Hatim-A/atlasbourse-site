@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-19T12:27:53.700Z",
+ "generated": "2026-12-19T21:28:04.514Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,19 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Séance à Casablanca",
+   "url": "https://ecoactu.ma/bourse-de-casablanca-la-brvm-et-la-bourse-du-rwanda/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-19T14:00:26Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Enquête sur la conjoncture des entreprises",
    "url": "https://www.challenge.ma/conjoncture-le-regne-du-cash-se-prolonge-328262/",
@@ -675,19 +688,6 @@
    "language": "French",
    "country": "Morocco",
    "published": "2026-12-06T10:24:41Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Immobilier et logement",
-   "url": "https://www.challenge.ma/immobilier-professionnel-les-transactions-decrochent-les-bureaux-sous-pression-327544/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-05T14:00:08Z",
    "topics": [
     "economy"
    ],
