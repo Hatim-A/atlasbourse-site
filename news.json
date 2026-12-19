@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-18T22:09:16.620Z",
+ "generated": "2026-12-19T12:27:53.700Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,32 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Enquête sur la conjoncture des entreprises",
+   "url": "https://www.challenge.ma/conjoncture-le-regne-du-cash-se-prolonge-328262/",
+   "domain": "challenge.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-19T12:00:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "CGEM · Projets d’investissement",
+   "url": "https://ecoactu.ma/fsbf-cgem-et-amic-le-capital-investissement-au-coeur/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-19T09:00:14Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Saham Bank · Actualité financière",
    "url": "https://ecoactu.ma/saham-bank-elue-service-client-de-lannee-2027/",
@@ -666,23 +692,6 @@
     "economy"
    ],
    "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Holmarcom · Offre publique",
-   "url": "https://ecoactu.ma/bourse-de-casablanca-holmarcom-et-atlantasanad-lancent-officiellement-leur-opa-obligatoire-sur-la-bmci/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-05T10:00:34Z",
-   "topics": [
-    "market",
-    "issuers"
-   ],
-   "symbols": [
-    "ATL",
-    "BCI"
-   ],
    "kind": "topic"
   }
  ]
