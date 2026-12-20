@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-19T21:28:04.514Z",
+ "generated": "2026-12-20T12:34:33.688Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -675,19 +675,6 @@
    "language": "French",
    "country": "Morocco",
    "published": "2026-12-07T08:00:00Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Projets d’investissement",
-   "url": "https://www.challenge.ma/les-investissements-directs-etrangers-au-maroc-enchainent-les-records-en-2026-327552/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-06T10:24:41Z",
    "topics": [
     "economy"
    ],
