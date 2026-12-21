@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-20T12:34:33.688Z",
+ "generated": "2026-12-21T15:42:21.744Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,71 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Bank Al-Maghrib · Actualité financière",
+   "url": "https://www.challenge.ma/bank-al-maghrib-la-reforme-monetaire-reportee-328368/",
+   "domain": "challenge.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-21T13:15:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Tourisme",
+   "url": "https://ecoactu.ma/lonmt-experiences-touristiques-sa-strategie-2027/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-21T12:00:40Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Développement territorial",
+   "url": "https://ecoactu.ma/tamwilcom-centre-daffaires-dakhla-tournee-territoires/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-21T10:00:33Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Prix à la consommation",
+   "url": "https://ecoactu.ma/ipc-inflation-novembre-transports-produits-alimentaires/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-21T09:00:33Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Prix à la consommation",
+   "url": "https://www.hcp.ma/L-Indice-des-prix-a-la-consommation-IPC-du-mois-de-Novembre-2026_a4386.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-21T08:00:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Séance à Casablanca",
    "url": "https://ecoactu.ma/bourse-de-casablanca-la-brvm-et-la-bourse-du-rwanda/",
@@ -625,58 +690,6 @@
    "published": "2026-12-08T08:10:04Z",
    "topics": [
     "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Bourse de Casablanca · ouverture de séance",
-   "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-hausse-7/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-07T12:30:57Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Épargne",
-   "url": "https://www.challenge.ma/lepargne-des-marocains-augmente-de-13-en-2025-327690/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-07T09:53:51Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Comptabilité nationale",
-   "url": "https://www.hcp.ma/Les-comptes-nationaux-des-secteurs-institutionnels-2025-Base-2014-Decembre-2026-Rapport-complet_a4378.html",
-   "domain": "hcp.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-07T08:15:00Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Comptabilité nationale",
-   "url": "https://www.hcp.ma/Note-d-information-relative-aux-comptes-nationaux-des-secteurs-institutionnels-de-l-annee-2025_a4377.html",
-   "domain": "hcp.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-07T08:00:00Z",
-   "topics": [
-    "economy"
    ],
    "symbols": [],
    "kind": "topic"
