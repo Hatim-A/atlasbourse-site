@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-21T15:42:21.744Z",
+ "generated": "2026-12-22T14:18:10.835Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,19 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Bourse de Casablanca · ouverture de séance",
+   "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-baisse-5/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-22T11:30:48Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Bank Al-Maghrib · Actualité financière",
    "url": "https://www.challenge.ma/bank-al-maghrib-la-reforme-monetaire-reportee-328368/",
@@ -662,32 +675,6 @@
    "language": "French",
    "country": "Morocco",
    "published": "2026-12-08T17:11:22Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "BAM · Dépôts bancaires",
-   "url": "https://ecoactu.ma/bam-les-depots-avoisinent-1-442-mmdh-a-fin-octobre/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-08T13:30:37Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Watec · IPO",
-   "url": "https://ecoactu.ma/watec-lance-ipo-pour-un-montant-global-de-7827-mdh/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-08T08:10:04Z",
    "topics": [
     "market"
    ],
