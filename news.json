@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-22T14:18:10.835Z",
+ "generated": "2026-12-22T23:16:01.120Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,19 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "AMMC · Actualité financière",
+   "url": "https://ecoactu.ma/lammc-et-luae-cma-renforcement-leur-cooperation/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-22T16:30:39Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Bourse de Casablanca · ouverture de séance",
    "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-baisse-5/",
@@ -664,19 +677,6 @@
    "published": "2026-12-09T08:00:00Z",
    "topics": [
     "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Watec · IPO",
-   "url": "https://www.challenge.ma/watec-lorgne-782-mdh-pour-son-introduction-en-bourse-video-327775/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-08T17:11:22Z",
-   "topics": [
-    "market"
    ],
    "symbols": [],
    "kind": "topic"
