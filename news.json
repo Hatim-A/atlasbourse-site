@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-22T23:16:01.120Z",
+ "generated": "2026-12-23T14:00:49.954Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -623,58 +623,6 @@
    "language": "French",
    "country": "Morocco",
    "published": "2026-12-09T21:22:00Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Commerce de gros et services",
-   "url": "https://ecoactu.ma/services-et-commerce-de-gros-stabilite-pour-fin-2026/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-09T11:30:29Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Bourse de Casablanca · ouverture de séance",
-   "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-bonne-mine-4/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-09T10:30:47Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Projets d’investissement",
-   "url": "https://ecoactu.ma/reforme-de-linvestissement-bilan-contraste-2026/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-09T09:00:06Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Enquête sur la conjoncture des entreprises",
-   "url": "https://www.hcp.ma/Resultats-des-enquetes-trimestrielles-de-conjoncture-aupres-des-entreprises-4eme-trimestre-2026_a4376.html",
-   "domain": "hcp.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-09T08:00:00Z",
    "topics": [
     "economy"
    ],
