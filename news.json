@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-23T14:00:49.954Z",
+ "generated": "2026-12-23T23:11:38.307Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,45 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "HCP · Actualité financière",
+   "url": "https://www.hcp.ma/HCP-FAO-un-partenariat-renforce-au-service-de-l-eclairage-des-politiques-de-developpement_a4387.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-23T16:38:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Assurances",
+   "url": "https://ecoactu.ma/assurances-une-croissance-a-deux-chiffres/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-23T15:00:42Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Opérations de croissance externe",
+   "url": "https://ecoactu.ma/holcim-maroc-engage-un-projet-dacquisition/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-23T14:00:01Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "AMMC · Actualité financière",
    "url": "https://ecoactu.ma/lammc-et-luae-cma-renforcement-leur-cooperation/",
@@ -612,19 +651,6 @@
    "published": "2026-12-10T09:53:39Z",
    "topics": [
     "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Démographie et recensement",
-   "url": "https://www.hcp.ma/Caracteristiques-demographiques-et-socio-economiques-de-la-population-selon-les-resultats-du-recensement-general-de-la_a4380.html",
-   "domain": "hcp.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-09T21:22:00Z",
-   "topics": [
-    "economy"
    ],
    "symbols": [],
    "kind": "topic"
