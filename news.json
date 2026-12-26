@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-25T18:48:30.420Z",
+ "generated": "2026-12-26T13:24:37.331Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -612,32 +612,6 @@
    "published": "2026-12-14T09:00:34Z",
    "topics": [
     "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "OCP · Actualité financière",
-   "url": "https://www.challenge.ma/groupe-ocp-transformer-les-difficultes-en-opportunites-327832/",
-   "domain": "challenge.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-12T13:04:48Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Investissement · projets de la commission nationale",
-   "url": "https://ecoactu.ma/commission-nationale-des-investissements-12-session/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-12T09:00:31Z",
-   "topics": [
-    "economy"
    ],
    "symbols": [],
    "kind": "topic"
