@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-26T13:24:37.331Z",
+ "generated": "2026-12-26T22:00:32.962Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,45 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Prix à la consommation",
+   "url": "https://www.hcp.ma/L-Indice-des-prix-a-la-consommation-IPC-Base-100--2017--100-%D8%A3%D8%B3%D8%A7%D8%B3-Aout-2026_a4395.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-26T21:57:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Prix à la consommation",
+   "url": "https://www.hcp.ma/L-Indice-des-prix-a-la-consommation-IPC-Base-100--2017--100-%D8%A3%D8%B3%D8%A7%D8%B3-Juillet-2026_a4394.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-26T21:30:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Prix à la consommation",
+   "url": "https://www.hcp.ma/L-Indice-des-prix-a-la-consommation-IPC-Base-100--2017--100-%D8%A3%D8%B3%D8%A7%D8%B3-Juin-2026_a4393.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-26T21:10:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "OCP · Actualité financière",
    "url": "https://ecoactu.ma/ocp-strategie-financiere-bien-orchestree/",
