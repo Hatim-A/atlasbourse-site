@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T13:34:05.290Z",
+ "generated": "2026-12-28T22:38:48.458Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -18,6 +18,58 @@
   "terms": "https://www.gdeltproject.org/about.html"
  },
  "articles": [
+  {
+   "title": "Marché du travail",
+   "url": "https://www.hcp.ma/Transition-juste-et-emploi-au-Maroc-Developpement-et-premieres-applications-du-modele-e3-ma_a4399.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-28T14:33:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Marché du travail",
+   "url": "https://www.hcp.ma/Transition-juste-et-emploi-au-Maroc-Developpement-et-premieres-applications-du-modele-e3-ma_a4398.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-28T14:05:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Marché du travail",
+   "url": "https://www.hcp.ma/Transition-juste-et-emploi-au-Maroc-Developpement-et-premieres-applications-du-modele-e3-ma_a4397.html",
+   "domain": "hcp.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-28T13:28:00Z",
+   "topics": [
+    "economy"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
+  {
+   "title": "Bourse de Casablanca · ouverture de séance",
+   "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-bonne-mine-5/",
+   "domain": "ecoactu.ma",
+   "language": "French",
+   "country": "Morocco",
+   "published": "2026-12-28T12:30:10Z",
+   "topics": [
+    "market"
+   ],
+   "symbols": [],
+   "kind": "topic"
+  },
   {
    "title": "Fiscalité",
    "url": "https://www.challenge.ma/recettes-fiscales-une-hausse-exceptionnelle-a-prevoir-en-2026-328581/",
@@ -610,58 +662,6 @@
    "language": "French",
    "country": "Morocco",
    "published": "2026-12-15T08:30:45Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Banques et crédit",
-   "url": "https://ecoactu.ma/supervision-bancaire-regulateurs-arabes-conclave-rabat/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-14T16:30:00Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Bourse de Casablanca · ouverture de séance",
-   "url": "https://ecoactu.ma/la-bourse-de-casablanca-demarre-en-hausse-8/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-14T10:30:41Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Enquête sur la conjoncture des entreprises",
-   "url": "https://ecoactu.ma/conjoncture-signaux-contrastes-de-leconomie-marocaine/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-14T09:30:13Z",
-   "topics": [
-    "economy"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Bank Al-Maghrib · Politique monétaire",
-   "url": "https://ecoactu.ma/taux-directeur-marche-statu-quo-bank-al-maghrib/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-14T09:00:34Z",
    "topics": [
     "market"
    ],
