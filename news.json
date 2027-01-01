@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-31T19:58:03.021Z",
+ "generated": "2027-01-01T19:59:57.464Z",
  "partial": true,
  "feeds": [
   "https://ecoactu.ma/finances/bourse/feed/",
@@ -456,45 +456,6 @@
    "published": "2026-12-19T09:00:14Z",
    "topics": [
     "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Saham Bank · Actualité financière",
-   "url": "https://ecoactu.ma/saham-bank-elue-service-client-de-lannee-2027/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-18T13:00:09Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Banques et crédit",
-   "url": "https://ecoactu.ma/liquidite-bancaire-le-deficit-se-creuse-a-1434-milliards/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-18T12:00:39Z",
-   "topics": [
-    "market"
-   ],
-   "symbols": [],
-   "kind": "topic"
-  },
-  {
-   "title": "Opérations de croissance externe",
-   "url": "https://ecoactu.ma/sothema-finalisation-de-lacquisition-de-ramo-pharm/",
-   "domain": "ecoactu.ma",
-   "language": "French",
-   "country": "Morocco",
-   "published": "2026-12-18T11:30:09Z",
-   "topics": [
-    "economy"
    ],
    "symbols": [],
    "kind": "topic"
